@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>일행 — 여행 초대</title>
+<meta name="robots" content="noindex">
+<style>
+:root{color-scheme:light dark;--text:#1c1c1e;--secondary:#6e6e73;--accent:#3d4a8a;--card:#f5f5f7;--bg:#fff}
+@media (prefers-color-scheme:dark){:root{--text:#f5f5f7;--secondary:#98989d;--card:#1c1c1e;--bg:#000;--accent:#9aa6ff}}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;text-align:center}
+.wrap{max-width:420px;margin:0 auto;padding:64px 24px}
+h1{font-size:26px;margin-bottom:10px}
+p{font-size:16px;color:var(--secondary);line-height:1.7}
+.code{font:700 44px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:4px;background:var(--card);border-radius:18px;padding:20px 0;margin:28px 0}
+.btn{display:block;border-radius:14px;padding:16px;font-size:17px;font-weight:600;text-decoration:none;margin:12px 0}
+.primary{background:var(--accent);color:#fff}
+.secondary{background:var(--card);color:var(--accent)}
+</style></head><body><div class="wrap">
+<h1 id="t">여행에 초대받았어요</h1>
+<p id="s">일행 앱에서 이 코드로 합류하면 날짜, 갈 곳, 준비할 일을 같이 정할 수 있어요.</p>
+<div class="code" id="code">······</div>
+<a class="btn primary" id="open" href="#">일행 앱에서 열기</a>
+<a class="btn secondary" id="store" href="https://apps.apple.com/app/id6846082938">App Store에서 받기</a>
+<p id="h">앱을 받은 뒤 ‘코드로 합류’에 위 코드를 넣어 주세요.</p>
+</div>
+<script>
+var c=(new URLSearchParams(location.search).get('c')||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,6);
+document.getElementById('code').textContent=c.length==6?c.slice(0,3)+' '+c.slice(3):'······';
+document.getElementById('open').href='tripmates://join?c='+c;
+if(!/^ko/i.test(navigator.language||'')){
+ document.documentElement.lang='en';document.title='Tripmates — Trip invitation';
+ var t={t:'You are invited on a trip',s:'Join with this code in Tripmates to pick dates, places and to-dos together.',open:'Open in Tripmates',store:'Get it on the App Store',h:'After installing, tap “Join with Code” and enter the code above.'};
+ for(var k in t)document.getElementById(k).textContent=t[k];
+}
+</script>
+</body></html>
