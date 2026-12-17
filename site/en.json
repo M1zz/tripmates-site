@@ -1,0 +1,89 @@
+{
+  "title": "Tripmates: plan a group trip on one screen",
+  "description": "List every place you want to go, then decide when by dropping them on the timetable. One 6-character code puts everyone on the same trip.",
+  "hero": {
+    "headline": "One trip,\neveryone on the same page",
+    "lead": "Dates, places, bookings and who is joining when, all on one screen and settled with everyone's answers.",
+    "cta": "Get it free on the App Store",
+    "note": "No sign-up and no ads."
+  },
+  "problem": {
+    "title": "Is your trip buried in a group chat?",
+    "text": "Dates in one message, restaurants in another, and nobody remembers who booked the car. Tripmates keeps every decision in one place."
+  },
+  "features": [
+    {
+      "title": "Places first, times later",
+      "text": "Type a restaurant, café or sight, press return, and keep going. Decide when to go once the list is there.",
+      "shot": "02-places"
+    },
+    {
+      "title": "Agree on a timetable",
+      "text": "Drag a place onto the timetable to suggest a time. Once everyone agrees, it is on the schedule. Families can split into a group and follow their own plan.",
+      "shot": "03-schedule"
+    },
+    {
+      "title": "Invite with a 6-character code",
+      "text": "Whoever enters the code gets the same trip, and changes stay in sync from then on. Add a profile for a child or a friend without the app and answer for them.",
+      "shot": "06-invite"
+    }
+  ],
+  "steps": {
+    "title": "Three steps to start",
+    "items": [
+      {
+        "title": "Start a trip",
+        "text": "Each person enters when they arrive and leave."
+      },
+      {
+        "title": "Collect places",
+        "text": "Everyone adds what they want to see."
+      },
+      {
+        "title": "Split the bookings",
+        "text": "Pick who handles each, and by when."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Questions",
+    "items": [
+      {
+        "q": "Does everyone need an account?",
+        "a": "No. There is no sign-up. They enter the invite code."
+      },
+      {
+        "q": "What if someone joins late?",
+        "a": "Each person sets their own arrival and departure, so late and early travellers fit in the same trip."
+      },
+      {
+        "q": "Can it read my booking?",
+        "a": "Yes. Add a photo of your confirmation and it reads the booking number, flight number and times."
+      },
+      {
+        "q": "Which devices does it run on?",
+        "a": "iPhone, iPad and Mac, in sync with the same Apple Account."
+      },
+      {
+        "q": "I deleted a trip by mistake.",
+        "a": "You can restore it within 30 days."
+      }
+    ]
+  },
+  "closing": {
+    "headline": "Start the next trip\nwith one code",
+    "cta": "Get it free on the App Store"
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "languages": "Language",
+    "privacy": "Privacy Policy",
+    "contact": "Questions or ideas? Email {email}.",
+    "links": [
+      [
+        "Support",
+        "support.html"
+      ]
+    ]
+  }
+}

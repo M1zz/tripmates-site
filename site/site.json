@@ -1,0 +1,40 @@
+{
+  "name": {
+    "en": "Tripmates",
+    "ko": "일행"
+  },
+  "url": "https://m1zz.github.io/tripmates-site/",
+  "appStoreId": "6846082938",
+  "email": "leeo@kakao.com",
+  "copyright": "Tripmates",
+  "year": 2026,
+  "color": {
+    "light": "#24407A",
+    "dark": "#8FB0F5",
+    "darkBg": "#0a0d0f"
+  },
+  "shots": [
+    "01-plan",
+    "02-places",
+    "03-schedule",
+    "06-invite"
+  ],
+  "shotsFrom": "raw/iphone",
+  "shotsFallback": "en",
+  "frame": "phone",
+  "screenshots": "../../../Auto/일행/docs/screenshots",
+  "locales": [
+    {
+      "code": "en",
+      "path": "en/",
+      "shots": "en",
+      "name": "English"
+    },
+    {
+      "code": "ko",
+      "path": "",
+      "shots": "ko",
+      "name": "한국어"
+    }
+  ]
+}
